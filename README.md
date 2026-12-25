@@ -1,67 +1,31 @@
+<img src="assets/header.svg" width="100%" alt="Tomoya Sawada (澤田 知也). A painted calico cat whose tail, dipped in red paint, underlines the name.">
 
-<div align="center">
-<img height="150" src="assets/hello-inugami.png">
-</div>
+I'm an AI engineer building domain-specific models. I have a Ph.D. in computer science, where I worked on image generation: teaching networks to paint with brush strokes and to draw anime characters.
 
-<a href="https://wakatime.com/@8edde502-4bff-415e-a238-c7b1e6d531c3"><img src="https://wakatime.com/badge/user/8edde502-4bff-415e-a238-c7b1e6d531c3.svg?style=flat-square" alt="Total time coded since Aug 16 2023" /></a>
+### Research
 
-<!--
-Hi, I'm [Tomoya Sawada (STomoya)](https://stomoya.github.io/), a student 👨‍🎓 from Japan. Currently intrested in Machine Learning (Deep Learning) 🤖, Programming 🖥️ and Illustrated Images ✍️.
+- **[Quality Assessment of Synthetic Images via Spatial Distortion Recognition](https://doi.org/10.1007/s00138-025-01724-6)**<br>
+  Machine Vision and Applications, 2025. Scores GAN images by learning from artificially distorted real ones.
+- **[Evaluation of Illustration Generators with Domain-Specific Representations](https://doi.org/10.1007/978-3-031-92808-6_9)**<br>
+  ECCV 2024 Workshops.
+- **[MambaPainter: Neural Stroke-Based Rendering in a Single Step](https://doi.org/10.1145/3681756.3697906)** · [code](https://github.com/STomoya/MambaPainter)<br>
+  SIGGRAPH Asia 2024 Posters. Predicts over 100 brush strokes in one inference step.
+- **[Illustrated Character Face Super-Deformation via Unsupervised Image-to-Image Translation](https://doi.org/10.1007/s00530-023-01255-y)** · [code](https://github.com/STomoya/ChibiGAN)<br>
+  Multimedia Systems, 2024. Turns character faces into chibi style without paired data.
 
+### Code
 
----
+- **[animeface](https://github.com/STomoya/animeface)**: GANs and other deep models, reimplemented and trained on anime illustrations
+- **[ptfid](https://github.com/STomoya/ptfid)**: FID, KID, precision & recall and other metrics for image generators, in PyTorch
+- **[storch](https://github.com/STomoya/storch)**: PyTorch utilities that fit into your own training loop, with no `Trainer` class
 
-## 🐱 I can
+### Activity
 
-![Python](https://img.shields.io/badge/-Python-1F0000?style=flat-square&logo=python)
-![PyTorch](https://img.shields.io/badge/-PyTorch-1F0000?style=flat-square&logo=pytorch)
-![Git](https://img.shields.io/badge/-Git-1F0000?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-1F0000?style=flat-square&logo=github)
-![Docker](https://img.shields.io/badge/-Docker-1F0000?style=flat-square&logo=docker)
-![GNU Bash](https://img.shields.io/badge/-GNU_Bash-1F0000?style=flat-square&logo=gnubash)
-![Ubuntu](https://img.shields.io/badge/-Ubuntu-1F0000?style=flat-square&logo=ubuntu)
-![Windows](https://img.shields.io/badge/-Windows-1F0000?style=flat-square&logo=windows)
-![MacOS](https://img.shields.io/badge/-MacOS-1F0000?style=flat-square&logo=macos)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/STomoya/STomoya/output/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/STomoya/STomoya/output/activity-light.svg" width="100%" alt="My GitHub contributions over the last 26 weeks, one brush dab per day, and my most used languages">
+</picture>
 
----
+[Hugging Face](https://huggingface.co/STomoya) · [Website](https://stomoya.github.io/) · [X](https://x.com/STomoya0110)
 
-## 🐱 Links
-
-[![gmail](https://img.shields.io/badge/-GMail-1F0000?style=flat-square&logo=gmail)](https://stomoya0110@gmail.com)
-[![twitter](https://img.shields.io/badge/-@STomoya0110-1F0000?style=flat-square&logo=twitter)](https://twitter.com/STomoya0110)
-
----
-
--->
-
-## 🐱 GitHub Stats
-
-<div align="center">
-<a href="#"><img align="center" height=180 src="https://github-stats-extended.vercel.app/api?username=STomoya&show_icons=true&theme=cobalt"></a>
-<!--
-<a href="#"><img align="center" height=180 src="https://github-stats-extended.vercel.app/api/top-langs/?username=STomoya&hide=jupyter%20notebook&layout=compact&theme=cobalt&langs_count=8&card_width=350"></a>
--->
-<a href="#"><img align="top" src="https://github-stats-extended.vercel.app/api/wakatime?username=STomoya&layout=compact&theme=cobalt&langs_count=10"></a>
-</div>
-
-<!-- ---
-
-## 🐱 Repositories
-
-
-
-</br>
-
-<a href="https://github.com/STomoya/animeface/" target="_blank">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=STomoya&repo=animeface&theme=cobalt">
-</a>
-<a href="https://github.com/STomoya/storch/" target="_blank">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=STomoya&repo=storch&theme=cobalt">
-</a>
--->
-
----
-
-## 🐱 Metrics
-
-<div align="center"><img src="github-metrics.svg"></div>
+<a href="https://wakatime.com/@8edde502-4bff-415e-a238-c7b1e6d531c3"><img src="https://wakatime.com/badge/user/8edde502-4bff-415e-a238-c7b1e6d531c3.svg?style=flat-square" alt="Total time coded since Aug 16 2023"></a>

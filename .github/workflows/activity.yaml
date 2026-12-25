@@ -1,0 +1,45 @@
+name: Activity
+
+on:
+  schedule:
+    - cron: "17 15 * * *" # 00:17 JST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/activity.py
+      - .github/workflows/activity.yaml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: activity
+  cancel-in-progress: true
+
+jobs:
+  paint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Paint
+        env:
+          # Optional. With your own token, private contributions are counted too.
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/activity.py "$GITHUB_REPOSITORY_OWNER" dist
+
+      # One commit, replaced on every run, so main never gets bot commits.
+      - name: Publish to the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: dist
+        run: |
+          git init --quiet --initial-branch=output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit --quiet --message "Update activity"
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
